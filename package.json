@@ -1,0 +1,27 @@
+{
+  "name": "language-of-love",
+  "version": "1.0.0",
+  "description": "Interactive 3D Rose & Peony built with 22,186 instances of 'I love you' in 117 languages using React, Three.js, and Vite.",
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node -e \"import('node:fs').then(f => f.rmSync('dist', { recursive: true, force: true }))\"",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
+  }
+}

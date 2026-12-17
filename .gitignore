@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.*
+
+# Cloudflare Wrangler
+.wrangler/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
