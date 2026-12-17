@@ -4,7 +4,7 @@
   "description": "Interactive 3D Rose & Peony built with 22,186 instances of 'I love you' in 117 languages using React, Three.js, and Vite.",
   "scripts": {
     "dev": "vite",
-    "prebuild": "node -e \"import('node:fs').then(f => f.rmSync('dist', { recursive: true, force: true }))\"",
+    "prebuild": "node -e \"import('node:fs').then(f => { f.rmSync('dist', { recursive: true, force: true }); f.rmSync('out', { recursive: true, force: true }); })\"",
     "build": "vite build",
     "preview": "vite preview"
   },
